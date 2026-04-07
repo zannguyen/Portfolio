@@ -1,4 +1,5 @@
 import "./App.css";
+import myPhoto from "./assets/myphoto.jpg";
 
 // ==========================================
 // PORTFOLIO - CẤU TRÚC MỚI
@@ -85,8 +86,274 @@ function App() {
         </div>
       </section>
 
+      {/* Thanh chaỵ công nghệ */}
+      <div className="marquee-wrap">
+        <div className="marquee-track">
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+          {/* Lap lai */}
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+        </div>
+      </div>
+
       {/* Bước 4: About Section */}
-      <section id="about"></section>
+      <section id="about">
+        {/* Bên trái: Hình ảnh + decorations */}
+        <div className="about-visual">
+          <div className="about-img-frame">
+            <img src={myPhoto} alt="Nguyen Van Nguyen" className="about-img" />
+          </div>
+          <div className="about-corner tl"></div>
+          <div className="about-corner br"></div>
+          <div className="about-badge">Available for work ✦</div>
+        </div>
+
+        {/* Bên phải: Nội dung */}
+        <div className="about-content">
+          <div className="section-tag">About me</div>
+          <h2 className="section-title">
+            Code.
+            <br />
+            Create.
+            <br />
+            <span className="accent-text">Impact.</span>
+          </h2>
+          <p className="about-text">
+            Tôi là một Full-stack Developer với hơn 1 năm kinh nghiệm xây dựng
+            các ứng dụng web từ ý tưởng đến production. Tôi tin rằng code tốt
+            không chỉ là code chạy được - mà là code có thể maintain, scale, và
+            đọc được bởi người khác.
+          </p>
+          <div className="about-info">
+            <div className="info-item">
+              <label>Họ tên</label>
+              <span>Nguyễn Văn Nguyên</span>
+            </div>
+            <div className="info-item">
+              <label>Địa điểm</label>
+              <span>Đà Nẵng, Việt Nam</span>
+            </div>
+            <div className="info-item">
+              <label>Email</label>
+              <span>nguyen2406gl@gmail.com</span>
+            </div>
+            <div className="info-item">
+              <label>Trạng thái</label>
+              <span className="accent-text">● Open to work</span>
+            </div>
+            <div className="info-item">
+              <label>Học vấn</label>
+              <span>Kỹ sư phần mềm - Đại học Duy Tân</span>
+            </div>
+            <div className="info-item">
+              <label>Ngoại ngữ</label>
+              <span>6.0 IELTS</span>
+            </div>
+          </div>
+          <a href="#" className="btn-primary">
+            <span>Tải CV của tôi</span>
+            <span>↓</span>
+          </a>
+        </div>
+      </section>
+      <div className="marquee-wrap">
+        <div className="marquee-track">
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+          {/* Lap lai */}
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+        </div>
+      </div>
+
+      <section id="goals">
+        <div className="goals-inner">
+          <div className="goals-quote-wrap">
+            <div className="section-tag-1">Mục tiêu</div>
+            <div className="goals-quote">
+              Trở thành Senior Developer & Xây dựng sản phẩm có tác động thực
+              sự.
+            </div>
+          </div>
+          <div className="goals-grid">
+            <div className="goal-card">
+              <div className="goal-icon">🚀</div>
+              <div className="goal-title">Technical Excellence</div>
+              <p className="goal-desc">
+                Master system design và architecture để xây dựng các hệ thống
+                scalable, reliable.
+              </p>
+            </div>
+            <div className="goal-card">
+              <div className="goal-icon">🌍</div>
+              <div className="goal-title">Global Impact</div>
+              <p className="goal-desc">
+                Contribute vào các open-source projects và xây dựng sản phẩm có
+                người dùng toàn cầu.
+              </p>
+            </div>
+            <div className="goal-card">
+              <div className="goal-icon">📚</div>
+              <div className="goal-title">Continuous Learning</div>
+              <p className="goal-desc">
+                Luôn cập nhật công nghệ mới: AI/ML integration, Web3, Edge
+                Computing.
+              </p>
+            </div>
+            <div className="goal-card">
+              <div className="goal-icon">👥</div>
+              <div className="goal-title">Team Leadership</div>
+              <p className="goal-desc">
+                Phát triển kỹ năng leadership để dẫn dắt team và mentor các
+                junior developers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="marquee-wrap">
+        <div className="marquee-track">
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+          {/* Lap lai */}
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+        </div>
+      </div>
 
       {/* Bước 5: Skills Section */}
       <section id="skills"></section>

@@ -132,7 +132,7 @@ nav {
   line-height: 1.6;
   margin-bottom: 48px;
 }
-.hero.cta {
+.hero-cta {
   display: flex;
   gap: 16px;
 }
@@ -150,9 +150,13 @@ nav {
   text-transform: uppercase;
   text-decoration: none;
   transition: all 0.3s;
-}
-.btn-primary {
   opacity: 0.85;
+}
+
+.btn-primary:hover {
+  border-color: var(--white);
+  background: rgba(10, 10, 10, 0.7);
+  color: var(--accent);
 }
 .btn-secondary {
   display: inline-flex;
@@ -189,9 +193,31 @@ nav {
   text-transform: uppercase;
 }
 .scroll-line {
+  position: relative;
   width: 60px;
   height: 1px;
   background: var(--gray-light);
+  overflow: hidden;
+}
+
+.scroll-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 100%;
+  width: 60%;
+  height: 100%;
+  background: var(--accent);
+  animation: line-run 1.5s linear infinite;
+}
+
+@keyframes line-run {
+  0% {
+    right: 100%;
+  }
+  100% {
+    right: -40%;
+  }
 }
 .hero-stats {
   position: absolute;
@@ -228,4 +254,283 @@ nav {
 }
 h1 {
   margin: 0;
+}
+
+.marquee-wrap {
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 16px 0;
+  background: var(--gray-dark);
+}
+.marquee-track {
+  display: flex;
+  gap: 0;
+  animation: marquee 20s linear infinite;
+  white-space: nowrap;
+  width: max-content;
+}
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding-right: 64px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.15);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.marquee-item .dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+@keyframes marquee {
+  0% {
+    transform: translate(0);
+  }
+  100% {
+    transform: translateX(-40%);
+  }
+}
+#about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  padding: 120px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.about-img-frame {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--gray-dark);
+  position: relative;
+  overflow: hidden;
+}
+.about-img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-self: center;
+  font-family: var(--font-display);
+  font-size: 120px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.05);
+}
+.about-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+.about-corner {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 2px solid var(--accent);
+}
+.about-visual {
+  position: relative;
+}
+.about-corner.tl {
+  top: -8px;
+  left: -8px;
+  border-bottom: none;
+  border-right: none;
+}
+.about-corner.br {
+  bottom: -8px;
+  right: -8px;
+  border-left: none;
+  border-top: none;
+}
+
+.about-badge {
+  position: absolute;
+  bottom: 24px;
+  left: -24px;
+  background: var(--accent);
+  color: var(--black);
+  padding: 12px 20px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.section-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-tag::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--accent);
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  margin: 0 0 32px;
+}
+.accent-text {
+  color: var(--accent);
+}
+.about-text {
+  font-size: 17px;
+  line-height: 1.8;
+  color: rgba(245, 245, 240, 0.7);
+  margin-bottom: 40px;
+}
+.about-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.info-item label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.info-item span {
+  font-size: 15px;
+  color: var(--white);
+}
+
+/* ==========================================
+   GOALS SECTION - Sửa layout để 2 cột bằng nhau
+   ========================================== */
+#goals {
+  background: var(--black);
+  padding: 120px 80px;
+  max-width: 100%;
+}
+
+.goals-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* 2 cột BẰNG NHAU - sửa từ 1fr 2fr */
+  gap: 80px;
+  align-items: start;
+}
+
+/* Cột trái - quote */
+.goals-quote-wrap {
+  padding-top: 0px; /* GIẢM 10px: từ 96px xuống 86px */
+}
+
+.goals-quote {
+  font-family: var(--font-name);
+  /* GIẢM 10px: từ clamp(64px, 5vw, 88px) xuống clamp(54px, 5vw, 78px) */
+  font-size: clamp(50px, 5vw, 74px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  position: relative;
+}
+
+.goals-quote::before {
+  content: '"';
+  position: absolute;
+  top: -46px; /* GIẢM 10px: từ -56px xuống -46px */
+  left: -10px;
+  font-size: 126px; /* GIẢM 10px: từ 136px xuống 126px */
+  color: var(--accent);
+  opacity: 0.3;
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+.section-tag-1 {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin-top: 0;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-tag-1::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--accent);
+}
+/* Cột phải - 4 cards */
+.goals-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-content: start; /* THÊM - cards không bị stretch */
+}
+
+/* TĂNG padding card để cards to hơn, cân bằng với quote */
+/* LƯU Ý: chỉ có 1 định nghĩa .goal-card - xóa bản trùng lặp ở dưới */
+.goal-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 50px; /* GIẢM 10px: từ 60px xuống 50px */
+  position: relative;
+  transition: all 0.3s;
+}
+
+.goal-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 0;
+  background: var(--accent);
+  transition: height 0.4s;
+}
+
+.goal-card:hover {
+  border-color: rgba(200, 255, 0, 0.2);
+  background: rgba(200, 255, 0, 0.03);
+}
+
+.goal-card:hover::before {
+  height: 100%;
+}
+.goal-icon {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+.goal-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+.goal-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--gray-light);
 }
