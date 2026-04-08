@@ -355,6 +355,133 @@ function App() {
         </div>
       </div>
 
+      <section id="experience">
+        <div className="experience-wrap">
+          <div className="section-header">
+            <div>
+              <div className="section-tag">Experience</div>
+              <h2 className="section-title">
+                Kinh nghiệm <br />
+                làm việc
+              </h2>
+            </div>
+            <div className="section-date">2023-PRESENT</div>
+          </div>
+          <div className="experience-list">
+            <div className="exp-item">
+              <div className="exp-meta">
+                <div className="exp-period">2023 - Hiện tại</div>
+                <div className="exp-company">TechViet Corp</div>
+              </div>
+              <div className="exp-content">
+                <div className="exp-title">Junior Frontend Developer</div>
+                <p className="exp-desc">
+                  Hoàn thành dự án cùng team frontend gồm 5 người, thiết kế kiến
+                  trúc micro-frontend cho hệ thống e-commerce với hơn 500K người
+                  dùng hàng tháng.
+                </p>
+                <div className="exp-tags">
+                  <span className="exp-tag">React</span>
+                  <span className="exp-tag">TypeScript</span>
+                  <span className="exp-tag">Next.js</span>
+                  <span className="exp-tag">GraphQL</span>
+                </div>
+              </div>
+            </div>
+            <div className="exp-item">
+              <div className="exp-meta">
+                <div className="exp-period">2022 — 2023</div>
+                <div className="exp-company">StartupX Việt Nam</div>
+              </div>
+              <div className="exp-content">
+                <div className="exp-title">Full-Stack Developer</div>
+                <p className="exp-desc">
+                  Phát triển từ đầu nền tảng SaaS quản lý nhân sự HR, thiết kế
+                  REST API và database schema, tích hợp payment gateway.
+                </p>
+                <div className="exp-tags">
+                  <span className="exp-tag">Node.js</span>
+                  <span className="exp-tag">PostgreSQL</span>
+                  <span className="exp-tag">Docker</span>
+                </div>
+              </div>
+            </div>
+            <div className="exp-item">
+              <div className="exp-meta">
+                <div className="exp-period">2021 — 2022</div>
+                <div className="exp-company">Freelance</div>
+              </div>
+              <div className="exp-content">
+                <div className="exp-title">Web Developer</div>
+                <p className="exp-desc">
+                  Nhận và hoàn thành 15+ dự án freelance cho các khách hàng
+                  trong và ngoài nước, xây dựng website và web application.
+                </p>
+                <div className="exp-tags">
+                  <span className="exp-tag">React</span>
+                  <span className="exp-tag">Laravel</span>
+                  <span className="exp-tag">MySQL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="marquee-wrap">
+        <div className="marquee-track">
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+          {/* Lap lai */}
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+        </div>
+      </div>
+
       {/* Bước 5: Skills Section */}
       <section id="skills"></section>
 
