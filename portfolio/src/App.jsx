@@ -483,7 +483,218 @@ function App() {
       </div>
 
       {/* Bước 5: Skills Section */}
-      <section id="skills"></section>
+      <section id="skills">
+        <div className="skill-wrap">
+          <div className="section-header">
+            <div>
+              <div className="section-tag">Skills</div>
+              <h2 className="section-title">
+                Kỹ năng &<br />
+                năng lực
+              </h2>
+            </div>
+          </div>
+          <div className="skills-grid">
+            <div className="skill-category">
+              <div className="skill-cat-title">Frontend</div>
+              <div className="skill-bars">
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>React / Next.js</span>
+                    <span className="skill-bar-pct">92%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "92%" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>TypeScript</span>
+                    <span className="skill-bar-pct">88%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "88%" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>CSS / Tailwind</span>
+                    <span className="skill-bar-pct">90%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "90%" }}
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="skill-category">
+              <div className="skill-cat-title">Backend</div>
+              <div className="skill-bars">
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>Node.js / Express</span>
+                    <span className="skill-bar-pct">85%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "85%" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>PostgreSQL / MySQL</span>
+                    <span className="skill-bar-pct">80%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "80%" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>GraphQL</span>
+                    <span className="skill-bar-pct">75%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "75%" }}
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="skill-category">
+              <div className="skill-cat-title">DevOps & Tools</div>
+              <div className="skill-bars">
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>Docker / Git</span>
+                    <span className="skill-bar-pct">90%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "90%" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>AWS / GCP</span>
+                    <span className="skill-bar-pct">88%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "70%" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="skill-bar-item">
+                  <div className="skill-bar-header">
+                    <span>CI/CD Pipeline</span>
+                    <span className="skill-bar-pct">75%</span>
+                  </div>
+                  <div className="skill-bar-track">
+                    <div
+                      className="skill-bar-fill"
+                      style={{ width: "75%" }}
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="soft-skills">
+            <div className="soft-skill-item">
+              <span className="soft-skill-icon">🧠</span>
+              <div className="soft-skill-name">Problem Solving</div>
+            </div>
+            <div className="soft-skill-item">
+              <span className="soft-skill-icon">💬</span>
+              <div className="soft-skill-name">Communication</div>
+            </div>
+            <div className="soft-skill-item">
+              <span className="soft-skill-icon">⚡</span>
+              <div className="soft-skill-name">Fast Learner</div>
+            </div>
+            <div className="soft-skill-item">
+              <span className="soft-skill-icon">🤝</span>
+              <div className="soft-skill-name">Teamwork</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="marquee-wrap">
+        <div className="marquee-track">
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+          {/* Lap lai */}
+          <span className="marquee-item">
+            <span className="dot"></span>React.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Node.js
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Typescript
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>PostgreSQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Docker
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>AWS
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>GraphQL
+          </span>
+          <span className="marquee-item">
+            <span className="dot"></span>Next.js
+          </span>
+        </div>
+      </div>
 
       {/* Bước 6: Projects Section */}
       <section id="projects"></section>
